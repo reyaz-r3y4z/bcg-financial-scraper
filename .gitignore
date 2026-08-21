@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Test and tool caches
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+
+# Generated output files
+data/processed/
+
+# Source PDFs are large and should not be uploaded
+data/raw/*.pdf
+
+# Operating-system files
+Thumbs.db
+.DS_Store

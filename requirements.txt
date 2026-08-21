@@ -1,0 +1,8 @@
+beautifulsoup4
+fastapi
+jupyterlab
+pandas
+pdfplumber
+pypdf
+requests
+uvicorn[standard]
