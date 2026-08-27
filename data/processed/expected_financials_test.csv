@@ -1,0 +1,10 @@
+Company,Fiscal Year,Total Revenue,Net Income,Total Assets,Total Liabilities,Cash Flow from Operating Activities,Units,Source File,Source Note
+Apple,2023,383285,96995,352583,290437,110543,USD millions,10-K Apple 2023.pdf,
+Apple,2024,391035,93736,364980,308030,118254,USD millions,10-K Apple 2024.pdf,
+Apple,2025,416161,112010,359241,285508,111482,USD millions,10-K Apple 2025.pdf,
+Microsoft,2023,211915,72361,411976,205753,87582,USD millions,10-K Microsoft 2023.pdf,
+Microsoft,2024,245122,88136,512163,243686,118548,USD millions,10-K Microsoft 2024.pdf,
+Microsoft,2025,281724,101832,619003,275524,136162,USD millions,10-K Microsoft 2022.pdf,Filename is incorrect; PDF content is Microsoft's fiscal 2025 Form 10-K
+Tesla,2023,96773,14974,106618,43009,13256,USD millions,10-K Tesla 2023.pdf,
+Tesla,2024,97690,7153,122070,48390,14923,USD millions,10-K Tesla 2024.pdf,
+Tesla,2025,94827,3855,137806,54941,14747,USD millions,10-K Tesla 2025.pdf,

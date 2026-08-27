@@ -6,3 +6,4 @@ pdfplumber
 pypdf
 requests
 uvicorn[standard]
+sentence-transformers

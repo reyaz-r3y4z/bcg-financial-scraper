@@ -14,8 +14,9 @@ __pycache__/
 # Environment variables and secrets
 .env
 
-# Generated output files
-data/processed/
+# Generated output files (keep the validated chatbot fixture)
+data/processed/*
+!data/processed/expected_financials_test.csv
 
 # Source PDFs are large and should not be uploaded
 data/raw/*.pdf
